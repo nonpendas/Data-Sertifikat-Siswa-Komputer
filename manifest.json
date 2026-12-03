@@ -1,0 +1,22 @@
+{
+  "name": "Ananda Course Computer - Sistem Pendataan Alumni & Nilai Kelulusan Siswa/i",
+  "short_name": "Ananda Course",
+  "description": "Sistem Pendataan Alumni & Nilai Kelulusan Siswa/i Ananda Course Computer",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf2f8",
+  "theme_color": "#fbcfe8",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
